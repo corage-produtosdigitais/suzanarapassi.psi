@@ -1,0 +1,47 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reconhecendo minhas emoções · Suzana Rapassi</title><meta name="description" content="Exercício breve de consciência emocional. Por Suzana Rapassi, psicóloga e neuropsicóloga."><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#5A3A28"><style>:root{--c:#A9603C;--c2:#F7E6CF;--bg:#FBF6EE;--ink:#3A2A22;--soft:#7A6A60;--line:#E8DAC8;--deep:#5A3A28}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:560px;margin:0 auto;padding:22px 18px 40px;min-height:100vh;display:flex;flex-direction:column}
+h1{font:italic 400 30px/1.2 Georgia,serif;margin:10px 0 12px;color:var(--deep)}
+h2{font:400 21px/1.3 Georgia,serif;margin:18px 0 10px;color:var(--deep)}
+p{margin:0 0 14px}.sub{color:var(--soft)}
+.top{font:italic 17px Georgia,serif;color:var(--deep);text-align:center;margin:0 0 6px}
+.btn{display:block;width:100%;min-height:58px;border-radius:16px;border:0;background:var(--c);color:#fff;font-weight:500;font-size:18px;font-family:inherit;cursor:pointer;margin-top:10px;text-align:center;text-decoration:none;padding:16px}
+.btn.sec{background:#fff;color:var(--c);border:1.5px solid var(--c)}
+.btn.ghost{background:transparent;color:var(--soft);border:0;min-height:44px;font-weight:600;font-size:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 16px}
+.card b{color:var(--deep)}b,strong{font-weight:500}
+input,select,textarea{width:100%;font:inherit;font-size:19px;padding:14px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);margin:0 0 12px}
+label{display:block;font-weight:500;margin:0 0 6px}
+.aviso{font-size:15px;color:var(--soft);margin-top:14px}
+.back{display:inline-block;color:var(--soft);font-size:17px;padding:8px 0;text-decoration:none}
+footer{margin-top:auto;padding-top:24px;text-align:center;font-size:15px;color:var(--soft)}
+.opt{display:block;width:100%;text-align:left;min-height:60px;padding:14px 16px;margin:0 0 12px;border-radius:16px;border:2px solid var(--line);background:#fff;font:inherit;color:inherit;cursor:pointer}
+.opt.on{border-color:var(--c);background:var(--c2)}
+.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:0 0 20px}.bar i{display:block;height:100%;background:var(--c);transition:width .25s}
+details{margin:0 0 10px}summary{font-weight:500;color:var(--deep);cursor:pointer;padding:10px 0;font-size:19px}ol{margin:6px 0 4px;padding-left:24px}li{margin:0 0 8px}
+.foto{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;margin:6px auto 12px;border:4px solid #fff;box-shadow:0 2px 10px rgba(90,58,40,.18)}.mono{width:104px;height:104px;border-radius:50%;background:var(--c);color:#FBF1E2;font:italic 400 56px/104px Georgia,serif;text-align:center;margin:6px auto 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.chip{padding:10px 16px;border-radius:99px;border:2px solid var(--line);background:#fff;font:inherit;font-size:17px;cursor:pointer}.chip.on{border-color:var(--c);background:var(--c2)}
+.circ{width:190px;height:190px;border-radius:50%;background:var(--c2);border:2px solid var(--c);margin:26px auto;display:flex;align-items:center;justify-content:center;text-align:center;font:italic 400 24px Georgia,serif;color:var(--deep);transition:transform 4s ease-in-out}
+.entry{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 10px}.entry small{color:var(--soft)}.ph{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin:6px auto 14px;border:4px solid #fff;box-shadow:0 4px 18px rgba(90,58,40,.18)}.lab{letter-spacing:.18em;font-size:12.5px;color:var(--c);text-align:center;margin:0 0 6px}h1.n{text-align:center;font-weight:400;font-family:Georgia,serif;font-size:32px;margin:0 0 6px}h1.n i{color:var(--c)}.c{text-align:center}</style></head><body><main><a class="back" href="index.html">← Voltar</a><p class="top">Suzana Rapassi · Psicóloga e Neuropsicóloga</p><h1>Reconhecendo minhas emoções</h1><p class="sub">Um exercício breve, no seu ritmo. Nada fica salvo.</p>
+<div id="ex"><div class="bar"><i id="pb"></i></div><div class="card"><h2 id="q" style="margin-top:0" aria-live="polite"></h2><div class="chips" id="ch"></div><textarea id="tx" rows="2" aria-label="Escreva com as suas palavras" placeholder="Ou escreva com as suas palavras"></textarea></div><button class="btn" id="nx" type="button"></button><button class="btn ghost" id="vt" type="button">Voltar uma pergunta</button></div>
+<div id="fim" hidden><div id="res"></div><a class="btn" href="respirar.html">Respirar por 1 minuto</a><button class="btn sec" id="de" type="button">Fazer de novo</button></div>
+<p class="aviso">Exercício de autoconhecimento. Não é diagnóstico e não substitui atendimento psicológico. Em sofrimento intenso, ligue 188 (CVV, 24 horas, gratuito).</p><footer>Corage produtos digitais, direitos reservados.<br>Desenvolvido por @eve.imagememarca</footer></main>
+<script>(function(){
+var Q=[["O que estou sentindo neste momento?",["Ansiedade","Tristeza","Raiva","Medo","Cansaço","Culpa","Solidão","Alegria","Calma","Gratidão","Não sei nomear"]],
+["Onde percebo essa emoção no meu corpo?",["Peito","Garganta","Estômago","Cabeça","Ombros e pescoço","Barriga","Mãos","Pernas","Não sei"]],
+["Do que estou precisando agora?",["Descansar","Conversar","Um abraço","Silêncio","Me movimentar","Organizar as ideias","Pedir ajuda","Colocar um limite","Chorar"]],
+["O que posso fazer por mim neste momento?",["Respirar fundo","Beber água","Caminhar um pouco","Falar com alguém de confiança","Escrever o que sinto","Fazer uma pausa","Dizer não a algo","Procurar apoio profissional"]]];
+var i=0,R=[],$=function(x){return document.getElementById(x)};
+function novo(){return{s:[],t:""}}
+function pode(){$("nx").disabled=!(R[i].s.length||R[i].t.trim());$("nx").style.opacity=$("nx").disabled?.45:1}
+function show(){var r=R[i]||(R[i]=novo());$("q").textContent=(i+1)+". "+Q[i][0];$("pb").style.width=(i+1)*25+"%";$("tx").value=r.t;$("ch").innerHTML="";
+Q[i][1].forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip"+(r.s.indexOf(o)>-1?" on":"");b.textContent=o;b.setAttribute("aria-pressed",r.s.indexOf(o)>-1);
+b.onclick=function(){var k=r.s.indexOf(o);k>-1?r.s.splice(k,1):r.s.push(o);b.classList.toggle("on");b.setAttribute("aria-pressed",k<0);pode()};$("ch").appendChild(b)});
+$("nx").textContent=i<3?"Próxima":"Ver minhas respostas";$("vt").hidden=!i;pode()}
+$("tx").oninput=function(){R[i].t=this.value;pode()};
+$("nx").onclick=function(){if(i<3){i++;show();return}$("ex").hidden=true;$("fim").hidden=false;$("res").innerHTML="";
+Q.forEach(function(q,n){var d=document.createElement("div");d.className="entry";var s=document.createElement("small");s.textContent=q[0];var p=document.createElement("p");p.style.margin="4px 0 0";p.textContent=R[n].s.concat(R[n].t.trim()?[R[n].t.trim()]:[]).join(", ");d.append(s,p);$("res").appendChild(d)});scrollTo(0,0)};
+$("vt").onclick=function(){i--;show()};
+$("de").onclick=function(){i=0;R=[];$("fim").hidden=true;$("ex").hidden=false;show()};
+show();if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")})();</script></body></html>
