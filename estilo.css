@@ -93,3 +93,7 @@ h3.sep{font-weight:500;font-size:17px;color:var(--navy);margin:28px 0 12px}
 @keyframes brilho{from{background-position:200% 0}to{background-position:-50% 0}}
 @media (min-width:760px){.anel{width:316px;height:316px;margin:0}.capa .anel img{width:300px;height:300px}}
 .capa .btn.ouro{background:var(--navy2)}
+
+.temas{text-align:left;margin-top:16px}
+.temas details{background:#fff;border:1px solid var(--line);border-radius:16px;margin:0 0 10px;padding:0 16px;transition:border-color .25s}
+.temas details[open]{border-color:var(--ouro)}.temas p{margin:0 0 14px}
