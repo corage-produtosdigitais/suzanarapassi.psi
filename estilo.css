@@ -45,7 +45,7 @@ main>*{animation:sobe .5s ease both}
 .site .in{max-width:960px;margin:0 auto;padding:0 20px}
 .site .estreito{max-width:640px}
 .site main{animation:none}
-.topo{position:sticky;top:0;z-index:40;background:rgba(248,245,239,.97);border-bottom:1px solid var(--ouro)}
+.topo{position:sticky;top:0;z-index:40;background:#F8F5EF;border-bottom:1px solid var(--ouro)}
 .topo .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;padding-top:10px;padding-bottom:6px}
 .marca{font-weight:500;color:var(--navy);text-decoration:none;font-size:18px;letter-spacing:.02em}.marca span{color:var(--ouro)}
 .topo nav{display:flex;gap:18px;width:100%;justify-content:space-between}
@@ -69,3 +69,27 @@ h3.sep{font-weight:500;font-size:17px;color:var(--navy);margin:28px 0 12px}
 .capa{text-align:left;padding:70px 0}.capa .in{display:flex;align-items:center;gap:60px}.capa img{width:300px;height:300px;margin:0}.capa h1{font-size:48px}
 .acoes{display:flex;gap:12px}.acoes .btn{width:auto;padding-left:24px;padding-right:24px}
 .grade{grid-template-columns:1fr 1fr}.faixa{padding:64px 0}}
+
+/* filetes dourados em movimento */
+#lido{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--ouro),#EBD9AE)}
+.capa{position:relative;overflow:hidden}.capa>.in{position:relative}
+.fios{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fios path{fill:none;stroke:var(--ouro);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.55}
+.anel{width:184px;height:184px;margin:0 auto 18px;position:relative;flex:none;display:flex;align-items:center;justify-content:center}
+.anel::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--ouro),#F3E3B8,var(--ouro) 35%,transparent 55%,var(--ouro) 80%,var(--ouro));-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+.capa .anel img{width:168px;height:168px;margin:0;border:0;padding:0}
+.faixa h2::after{width:90px;background:linear-gradient(90deg,transparent,var(--ouro),#F3E3B8,var(--ouro),transparent);background-size:200% 100%}
+.serv{position:relative;transition:transform .25s,box-shadow .25s}
+.btn.dourado{background:linear-gradient(110deg,var(--ouro) 35%,#EBD9AE 50%,var(--ouro) 65%);background-size:250% 100%}
+@media (hover:hover){.serv:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(20,40,75,.1)}.btn:hover{box-shadow:0 0 0 1px var(--ouro)}}
+@media (prefers-reduced-motion:no-preference){
+.fios path{stroke-dasharray:1;animation:traco 7s ease-in-out infinite alternate}.fios path:nth-child(2){animation-delay:.8s;opacity:.3}.fios path:nth-child(3){animation-delay:1.6s}
+.anel::before{animation:gira 9s linear infinite}
+.faixa h2::after{animation:brilho 3.5s linear infinite}
+.btn.dourado{animation:brilho 4.5s linear infinite}
+.surge{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.surge.visto{opacity:1;transform:none}}
+@keyframes traco{from{stroke-dashoffset:1}60%,to{stroke-dashoffset:0}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes brilho{from{background-position:200% 0}to{background-position:-50% 0}}
+@media (min-width:760px){.anel{width:316px;height:316px;margin:0}.capa .anel img{width:300px;height:300px}}
+.capa .btn.ouro{background:var(--navy2)}
