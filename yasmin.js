@@ -5,22 +5,22 @@ function n(t){return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").rep
 var CRISE=/suicid|me matar|me mato|quero morrer|queria morrer|vontade de morrer|prefiro morrer|morrer logo|(quero|queria|vou) sumir|vontade de sumir|nao (quero|queria) (mais )?(viver|existir|estar viv)|nao (aguento|suporto) mais|tirar (a )?minha (propria )?vida|acabar com (a )?(minha vida|tudo)|me (machuc|cort|fer)(ar|o|ando|ei|ado|ada)\b|automutil|overdose|vida nao (tem|vale)/;
 var RISCO=/(me |nos )(bate|bateu|agride|agrediu|ameaca|ameacou)|violencia|abuso|abusad|agressao|estupr/;
 var R=[
-["agendar",/agend|marcar|horario|consulta|vaga|whats|contato|telefone|falar com/,"Que bom! Você combina dia e horário direto com a Suzana pelo WhatsApp.",1],
-["valor",/valor|preco|quanto|custa|pagamento|pix|cartao|convenio|plano de saude|reembolso/,"Valores, formas de pagamento e convênio são combinados direto com a Suzana.",1],
-["onde",/online|presencial|onde|endereco|cidade|santo andre|local/,"A Suzana atende online e presencialmente em Santo André."],
-["neuro",/neuro|avaliacao|laudo|teste/,"A avaliação neuropsicológica ajuda a compreender como sua mente funciona, identificando habilidades e possíveis dificuldades. A indicação é conversada com a Suzana.",1],
-["terapia",/psicoterapia|terapia|como funciona|sessao/,"A psicoterapia é um espaço para reorganizar emoções, relações e escolhas.",1],
-["crp",/crp|registro|quem e|suzana|formacao/,"Suzana Rapassi é psicóloga e neuropsicóloga, CRP 06/97725. Em \"Conheça a Suzana\" você sabe mais."],
-["sigilo",/sigilo|segredo|privacidade|dados|grava/,"O que você escreve aqui não é salvo nem enviado. No atendimento, o sigilo é um dever previsto no Código de Ética do Psicólogo."],
-["temas",/ansied|ansios|tdah|atencao|luto|perda|relacion|casamento|namoro|depend|limite|autoestima|autoconhec|emoc|triste|raiva|medo|cansa|culpa|solid|estress|sobrecarga/,"Sinto que isso é importante para você. A Suzana acolhe temas como ansiedade, TDAH, luto, relacionamentos, autoestima e regulação emocional. Eu não avalio nem faço diagnóstico; numa consulta vocês olham isso com cuidado.",1],
-["eu",/voce e|robo|humana|psicologa\b|yasmin/,"Sou a IAsmin, assistente virtual. Não sou psicóloga e não faço atendimento psicológico."],
-["oi",/^(oi+|ola|bom dia|boa tarde|boa noite)\b/,"Oi! Que bom ter você aqui. Posso tirar dúvidas sobre atendimento, avaliação e agendamento."],
-["tchau",/obrigad|valeu|tchau/,"Eu que agradeço. Cuide-se bem!"]];
+["agendar",/agend|marcar|horario|consulta|vaga|whats|contato|telefone|falar com/,"Que bom que você quer dar esse passo. Chama a Suzana no WhatsApp e vocês combinam o dia e o horário, tá?",1],
+["valor",/valor|preco|quanto|custa|pagamento|pix|cartao|convenio|plano de saude|reembolso/,"Entendo, é importante se organizar. Valor, pagamento e convênio você vê direto com a Suzana, combinado?",1],
+["onde",/online|presencial|onde|endereco|cidade|santo andre|local/,"Dos dois jeitos: online ou presencial, em Santo André. Você escolhe o que cabe melhor na sua rotina."],
+["neuro",/neuro|avaliacao|laudo|teste/,"É um jeito de entender como a sua mente funciona: o que flui bem e onde pode haver dificuldade. Conversa com a Suzana para ver se é o seu caso.",1],
+["terapia",/psicoterapia|terapia|como funciona|sessao/,"É um espaço seu, para reorganizar emoções, relações e escolhas. Com calma, mas olhando de verdade para o que importa.",1],
+["crp",/crp|registro|quem e|suzana|formacao/,"A Suzana é psicóloga e neuropsicóloga, CRP 06/97725. Em \"Conheça a Suzana\" eu te mostro mais dela."],
+["sigilo",/sigilo|segredo|privacidade|dados|grava/,"Pode ficar tranquila(o): o que você escreve aqui não é salvo nem enviado. E no atendimento, o sigilo é um dever do Código de Ética do Psicólogo."],
+["temas",/ansied|ansios|tdah|atencao|luto|perda|relacion|casamento|namoro|depend|limite|autoestima|autoconhec|emoc|triste|raiva|medo|cansa|culpa|solid|estress|sobrecarga/,"Imagino que não esteja leve, e que bom que você falou. A Suzana acolhe temas como ansiedade, TDAH, luto, relacionamentos e autoestima. Aqui eu não avalio nem diagnostico, e não vou arriscar palpite: isso merece uma consulta.",1],
+["eu",/voce e|robo|humana|psicologa\b|yasmin/,"Sou a IAsmin, assistente virtual. Converso com carinho, mas não sou uma pessoa nem psicóloga. Para te acompanhar de verdade, é com a Suzana."],
+["oi",/^(oi+|ola|bom dia|boa tarde|boa noite)\b/,"Oi! Que bom te ver por aqui. Me conta: o que você quer saber?"],
+["tchau",/obrigad|valeu|tchau/,"Eu que agradeço. Se cuida de verdade, tá?"]];
 function responder(t){var s=n(t);
  if(CRISE.test(s))return{crise:1,t:"Sinto muito que você esteja passando por isso. Você não precisa ficar sozinha(o) agora. Ligue 188 (CVV, 24 horas, gratuito). Se houver risco imediato, ligue 192 (SAMU) ou vá ao pronto-socorro. Se puder, chame alguém de confiança para ficar com você."};
  if(RISCO.test(s))return{crise:1,t:"Sinto muito. Sua segurança vem primeiro. Em perigo agora, ligue 190. Para orientação sobre violência contra a mulher, ligue 180. Para apoio emocional, ligue 188 (CVV)."};
  for(var i=0;i<R.length;i++)if(R[i][1].test(s))return{t:R[i][2],wa:R[i][3]};
- return{t:"Essa eu não sei responder. A Suzana pode te ajudar direto.",wa:1}}
+ return{t:"Essa eu não sei te responder, e prefiro não inventar. Chama a Suzana que ela te explica.",wa:1}}
 if(typeof module!=="undefined"){module.exports=responder;return}
 var css=document.createElement("style");
 css.textContent="#yb{position:fixed;right:14px;bottom:14px;z-index:60;border:1px solid #B8975A;background:#14284B;color:#fff;border-radius:99px;padding:13px 18px;font:500 15px Poppins,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(12,26,51,.3)}"+
@@ -38,9 +38,10 @@ document.body.appendChild(b);document.body.appendChild(p);
 var m=p.querySelector("#ym"),inp=p.querySelector("input");
 function msg(t,c){var e=document.createElement("p");e.textContent=t;if(c)e.className=c;m.appendChild(e);m.scrollTop=m.scrollHeight;return e}
 function link(h,t){var a=document.createElement("a");a.href=h;a.textContent=t;a.target="_blank";a.rel="noopener";m.appendChild(a);m.scrollTop=m.scrollHeight}
-function perguntar(t){p.querySelector("#yc").style.display="none";msg(t,"eu");var r=responder(t),e=msg(r.t,r.crise?"sos":"");if(r.crise){link("tel:188","Ligar 188");link("tel:192","Ligar 192")}else if(r.wa)link(WA,"Agendar pelo WhatsApp");m.scrollTop=e.offsetTop-m.offsetTop-60}
+function perguntar(t){p.querySelector("#yc").style.display="none";msg(t,"eu");var r=responder(t);if(r.crise)return mostrar(r);var d=msg("digitando…");setTimeout(function(){d.remove();mostrar(r)},900)}
+function mostrar(r){var e=msg(r.t,r.crise?"sos":"");if(r.crise){link("tel:188","Ligar 188");link("tel:192","Ligar 192")}else if(r.wa)link(WA,"Agendar pelo WhatsApp");m.scrollTop=e.offsetTop-m.offsetTop-60}
 ["Como agendar?","Atende online?","Qual o valor?","Avaliação neuropsicológica"].forEach(function(t){var x=document.createElement("button");x.type="button";x.textContent=t;x.onclick=function(){perguntar(t)};p.querySelector("#yc").appendChild(x)});
-msg("Oi! Sou a IAsmin, assistente virtual da Suzana. Tiro dúvidas sobre o atendimento. Não faço atendimento psicológico nem diagnóstico. Em sofrimento intenso, ligue 188 (CVV).");
+msg("Oi, eu sou a IAsmin, assistente virtual da Suzana. Pode perguntar sobre o atendimento, sem cerimônia. Só um combinado: não faço terapia nem diagnóstico. Se a dor estiver forte agora, liga 188 (CVV).");
 b.onclick=function(){p.hidden=false;b.hidden=true};
 p.querySelector("header button").onclick=function(){p.hidden=true;b.hidden=false;b.focus()};
 p.addEventListener("keydown",function(e){if(e.key==="Escape")p.querySelector("header button").click()});
