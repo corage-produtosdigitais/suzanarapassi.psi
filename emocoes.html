@@ -26,4 +26,4 @@ $("de").onclick=function(){i=0;R=[];$("fim").hidden=true;$("ex").hidden=false;sh
 function aba(g){$("sig").hidden=!g;$("jogo").hidden=g;$("a1").className=g?"":"on";$("a2").className=g?"on":""}
 $("a1").onclick=function(){aba(false)};$("a2").onclick=function(){aba(true)};
 var P=new URLSearchParams(location.search),pre=P.get("e");if(pre&&S[pre])R[0]={s:[pre],t:""};
-show();aba(P.get("aba")==="significados");if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")})();</script><script src="som.js"></script></body></html>
+show();aba(P.get("aba")==="significados");if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")})();</script><script src="som.js?v=2"></script></body></html>
