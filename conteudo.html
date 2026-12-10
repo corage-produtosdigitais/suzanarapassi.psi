@@ -148,7 +148,7 @@ function desenha(){var o=M[m],mk=marcas(m),ini=new Date(y,m,1).getDay(),dias=new
  for(var d=1;d<=dias;d++){var e=mk.some(function(a){return a[0]===d}),hj=(m===hoje.getMonth()&&y===hoje.getFullYear()&&d===hoje.getDate());h+='<span class="'+(e?"e":"")+(hj?" h":"")+'">'+d+'</span>'}
  h+='</div>';
  if(mk.length)h+='<p style="margin:0 0 10px;font-size:15px"><b>Datas:</b> '+mk.map(function(a){return a[0]+" · "+esc(a[1])}).join(" · ")+'</p>';
- o.p.forEach(function(t,i){h+='<div class="it"><small>'+ROT[i]+'</small>'+esc(t.replace(/^[^:]+:\s*/,""))+'</div>'});
+ o.p.forEach(function(t,i){h+='<div class="it"><small>'+ROT[i]+'</small>'+esc((function(x){return x.charAt(0).toUpperCase()+x.slice(1)})(t.replace(/^[^:]+:\s*/,"")))+'</div>'});
  h+='<button class="btn" type="button" id="ang" style="margin-top:6px">Pedir mais ideias ao Gemini</button><p class="sub" style="font-size:14px;margin:6px 0 0;color:inherit">O pedido já vai copiado. Cole no Gemini.</p></div>';
  R.innerHTML=h;
  R.querySelector("#anp").onclick=function(){m--;if(m<0){m=11;y--}desenha()};
