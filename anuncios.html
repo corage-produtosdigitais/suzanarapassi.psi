@@ -1,0 +1,43 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"><title>Anúncios no Google · Suzana Rapassi</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#14284B"><style>:root{--c:#14284B;--c2:#E9EDF5;--bg:#F8F5EF;--ink:#1D2433;--soft:#5E6678;--line:#E3DCCD;--ouro:#B8975A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Poppins,system-ui,sans-serif}main{max-width:560px;margin:0 auto;padding:22px 18px 50px}
+h1{font:500 28px/1.2 Poppins,sans-serif;margin:10px 0 8px;color:var(--c)}h2{font:500 20px/1.3 Poppins,sans-serif;margin:22px 0 10px;color:var(--c)}p{margin:0 0 12px}.sub{color:var(--soft)}
+.back{display:inline-block;color:var(--soft);font-size:17px;padding:8px 0;text-decoration:none}
+.btn{display:block;width:100%;min-height:54px;border-radius:999px;border:0;background:var(--c);color:#fff;font:500 17px Poppins,sans-serif;cursor:pointer;margin-top:10px;text-align:center;text-decoration:none;padding:14px}.btn.sec{background:#fff;color:var(--c);border:1.5px solid var(--ouro)}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--ouro);border-radius:18px;padding:16px;margin:0 0 14px}
+label{display:block;font-weight:500;margin:8px 0 6px}select,input{width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:14px;background:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin:0 0 10px}summary{font-weight:500;color:var(--c);cursor:pointer;padding:12px 0}details[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+.aviso{font-size:15px;color:var(--soft)}footer{margin-top:30px;text-align:center;font-size:14px;color:var(--soft)}
+</style></head><body><script src="gate.js"></script><main><a class="back" href="area.html">← Voltar à Área da Dra.</a><h1>Anúncios no Google</h1><p class="sub">Prepare o seu primeiro anúncio e cole no Google. O app deixa tudo pronto; o anúncio é criado no site do Google, com a sua conta.</p>
+<div class="card"><b>Antes de começar</b><p class="aviso" style="margin-top:6px">O anúncio traz visitas e mensagens, não garante pacientes nem primeiro lugar. Comece com um valor baixo e olhe os números depois de duas semanas. Confirme com o CRP-06 as regras de publicidade: sem promessa de cura, sem comparar com outros profissionais e sem depoimentos de pacientes.</p></div>
+<h2>1. O que você quer divulgar?</h2>
+<label for="sv">Serviço</label><select id="sv"><option value="p">Psicoterapia</option><option value="n">Avaliação neuropsicológica</option><option value="a">Os dois</option></select>
+<label for="md">Atendimento</label><select id="md"><option value="a">Presencial e online</option><option value="p">Só presencial</option><option value="o">Só online</option></select>
+<h2>2. Textos prontos</h2><div id="out"></div>
+<h2>3. Quanto gastar</h2><label for="dia">Por dia (R$)</label><input id="dia" type="number" min="5" value="15" inputmode="decimal"><p id="calc" class="sub" style="margin-top:10px"></p>
+<h2>4. Passo a passo</h2>
+<details name="p"><summary>1. Abrir o Google Ads</summary><p>Entre com a conta Google da Suzana em <a href="https://ads.google.com" target="_blank" rel="noopener">ads.google.com</a>. Se aparecer a opção de modo especialista, escolha criar a campanha por conta própria.</p></details>
+<details name="p"><summary>2. Escolher o objetivo</summary><p>Escolha o objetivo de receber mensagens ou contatos (leads) e o tipo de campanha <b>Pesquisa</b>, que aparece quando alguém busca no Google. Os nomes das telas podem mudar um pouco.</p></details>
+<details name="p"><summary>3. Escolher onde mostrar</summary><p>Para atendimento presencial, escolha Santo André e as cidades vizinhas. Para online, escolha o estado de São Paulo ou o Brasil. Marque o idioma português.</p></details>
+<details name="p"><summary>4. Colocar o orçamento</summary><p>Use o valor por dia da calculadora acima. Comece pequeno e não aumente antes de ver resultado.</p></details>
+<details name="p"><summary>5. Colar as palavras de busca</summary><p>Cole a lista de palavras dos textos prontos. Escolha a correspondência <b>de frase</b>. Cole também as palavras negativas, para o anúncio não aparecer para quem busca curso, vaga ou coisa grátis.</p></details>
+<details name="p"><summary>6. Colar os textos do anúncio</summary><p>Cole os títulos e as descrições. No link final, coloque o endereço do seu app ou do seu site. Se puder, adicione o botão de ligação ou o WhatsApp.</p></details>
+<details name="p"><summary>7. Revisar e publicar</summary><p>Releia tudo e confira se não há promessa de cura nem comparação. O Google leva um tempo para aprovar o anúncio.</p></details>
+<details name="p"><summary>8. Olhar os números depois de 14 dias</summary><p>Veja quantos cliques e mensagens vieram e quanto custou cada mensagem. Se não vieram mensagens, pause, mude os textos ou fale com a Eve antes de gastar mais.</p></details>
+<a class="btn" href="https://ads.google.com" target="_blank" rel="noopener">Abrir o Google Ads</a>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+function ls(a,n){return a.filter(function(x){return x.length<=n})}
+function box(t,arr,n){var h='<div class="card"><b>'+t+'</b><div class="aviso" style="margin:4px 0 8px">'+(n?'Até '+n+' letras cada. ':'')+'Toque em copiar.</div>';
+ h+='<textarea readonly rows="'+Math.min(10,arr.length+1)+'" style="width:100%;font:inherit;font-size:16px;border:2px solid #E3DCCD;border-radius:12px;padding:10px">'+arr.join("\n")+'</textarea><button class="btn sec" type="button" data-c="1">Copiar</button></div>';return h}
+function gera(){var sv=$("sv").value,md=$("md").value,K=[],H=["Suzana Rapassi | CRP 06/97725","Ciência, Escuta e Cuidado","Agende pelo WhatsApp"],D=[];
+ var p=sv!=="n",n=sv!=="p";
+ if(p){K.push("psicóloga em santo andré","psicóloga santo andré","terapia em santo andré","psicoterapia santo andré");H.unshift("Psicóloga em Santo André","Psicoterapia com Escuta");D.push("Psicoterapia com escuta, ciência e cuidado. Atendimento com a Suzana Rapassi, CRP 06/97725.")}
+ if(n){K.push("avaliação neuropsicológica santo andré","neuropsicóloga em santo andré","neuropsicólogo santo andré","avaliação neuropsicológica");H.unshift("Avaliação Neuropsicológica","Neuropsicóloga em Santo André");D.push("Compreenda como sua mente funciona com uma avaliação neuropsicológica cuidadosa e clara.")}
+ if(md!=="p"){K.push("psicóloga online","terapia online");H.push("Atendimento Online");D.push("Atendimento online, com horário combinado. Chame no WhatsApp e tire suas dúvidas.")}
+ if(md!=="o"){H.push("Atendimento Presencial");D.push("Atendimento presencial em Santo André. Converse pelo WhatsApp e agende.")}
+ D.push("Um espaço seguro para cuidar da sua saúde mental. Fale com a Suzana pelo WhatsApp.");
+ var Ng=["grátis","gratuito","curso","vagas","emprego","faculdade","estágio","salário","concurso","apostila"];
+ $("out").innerHTML=box("Títulos",ls(H,30),30)+box("Descrições",ls(D,90),90)+box("Palavras de busca",K)+box("Palavras negativas",Ng);
+ Array.prototype.forEach.call(document.querySelectorAll("[data-c]"),function(b){b.onclick=function(){var t=b.previousElementSibling;try{navigator.clipboard.writeText(t.value).then(function(){b.textContent="Copiado!";setTimeout(function(){b.textContent="Copiar"},1500)})}catch(e){t.select()}}})}
+function calc(){var v=parseFloat($("dia").value)||0;$("calc").innerHTML="Em 14 dias de teste: <b>R$ "+(v*14).toFixed(0).replace(".",",")+"</b><br>Em um mês: cerca de <b>R$ "+(v*30.4).toFixed(0)+"</b>"}
+$("sv").onchange=$("md").onchange=gera;$("dia").oninput=calc;gera();calc()})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main></body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"><title>Minha semana · Suzana Rapassi</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#14284B"><style>:root{--c:#14284B;--c2:#E9EDF5;--bg:#F8F5EF;--ink:#1D2433;--soft:#5E6678;--line:#E3DCCD;--ouro:#B8975A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Poppins,system-ui,sans-serif}main{max-width:560px;margin:0 auto;padding:22px 18px 50px}
+h1{font:500 28px/1.2 Poppins,sans-serif;margin:10px 0 8px;color:var(--c)}h2{font:500 20px/1.3 Poppins,sans-serif;margin:22px 0 10px;color:var(--c)}p{margin:0 0 12px}.sub{color:var(--soft)}
+.back{display:inline-block;color:var(--soft);font-size:17px;padding:8px 0;text-decoration:none}
+.btn{display:block;width:100%;min-height:54px;border-radius:999px;border:0;background:var(--c);color:#fff;font:500 17px Poppins,sans-serif;cursor:pointer;margin-top:10px;text-align:center;text-decoration:none;padding:14px}.btn.sec{background:#fff;color:var(--c);border:1.5px solid var(--ouro)}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--ouro);border-radius:18px;padding:16px;margin:0 0 14px}
+label{display:block;font-weight:500;margin:8px 0 6px}select,input{width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:14px;background:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin:0 0 10px}summary{font-weight:500;color:var(--c);cursor:pointer;padding:12px 0}details[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+.aviso{font-size:15px;color:var(--soft)}footer{margin-top:30px;text-align:center;font-size:14px;color:var(--soft)}
+</style></head><body><script src="gate.js"></script><main><a class="back" href="area.html">← Voltar à Área da Dra.</a><h1>Minha semana</h1><p class="sub" id="tema"></p>
+<div id="lista"></div><p class="aviso">Toque no nome para criar a imagem. Depois de postar, marque o quadradinho.</p><script>
+(function(){var T=[["Ansiedade e sobrecarga emocional",0],["Regulação emocional e limites",1],["TDAH e atenção",4],["Luto e perdas",3]];
+var d=new Date(),wk=Math.min(4,Math.ceil(d.getDate()/7)),th=T[wk-1];
+var key="semana_"+d.getFullYear()+"_"+(d.getMonth()+1)+"_"+wk;
+document.getElementById("tema").textContent="Tema da semana: "+th[0];
+var I=[["Segunda","Você sabia? (carrossel)","car"],["Terça","Pensamento","pens"],["Quarta","Mito ou verdade","mito"],["Quinta","Você se identifica?","id"],["Sexta","Pergunta do dia","perg"],["Durante a semana","Sequência de Stories","seq"]];
+var S={};try{S=JSON.parse(localStorage.getItem(key))||{}}catch(e){}
+var L=document.getElementById("lista");
+I.forEach(function(x,k){var c=document.createElement("div");c.className="card";c.style.cssText="display:flex;gap:14px;align-items:center";
+var b=document.createElement("input");b.type="checkbox";b.style.cssText="width:28px;height:28px;flex:none;accent-color:#14284B";b.checked=!!S[k];b.setAttribute("aria-label","Postado");
+b.onchange=function(){S[k]=b.checked;try{localStorage.setItem(key,JSON.stringify(S))}catch(e){}};
+var a=document.createElement("a");a.href="estudio.html?t="+x[2]+(x[2]==="car"?"&i="+th[1]:"");a.style.cssText="color:#14284B;text-decoration:none;flex:1";a.innerHTML="<b style='font-weight:500'>"+x[0]+"</b><br><span class='sub' style='font-size:16px'>"+x[1]+"</span>";
+c.appendChild(b);c.appendChild(a);L.appendChild(c)})})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main></body></html>
