@@ -32,7 +32,7 @@ css.textContent="#yb{position:fixed;right:10px;top:100px;display:flex;align-item
 "#yc{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}#yc button{border:1px solid #E3DCCD;background:#fff;border-radius:99px;padding:7px 12px;font:400 13.5px Poppins,system-ui,sans-serif;color:#14284B;cursor:pointer}"+
 "#yf{display:flex;gap:8px;padding:0 12px 12px}#yf input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 14px;border:1px solid #E3DCCD;border-radius:99px}#yf button{border:0;background:#14284B;color:#fff;border-radius:99px;padding:0 16px;font:500 14px Poppins,system-ui,sans-serif;cursor:pointer}";
 document.head.appendChild(css);
-var b=document.createElement("button");b.id="yb";b.type="button";b.innerHTML=ROBO+"<span>IAsmin</span>";b.setAttribute("aria-label","Fale com a IAsmin, assistente virtual");
+var b=document.createElement("button");b.id="yb";b.type="button";b.innerHTML=ROBO+'<span style="text-align:left;line-height:1.25">IAsmin<small style="display:block;font-size:11.5px;font-weight:300">assistente virtual</small></span>';b.setAttribute("aria-label","Fale com a IAsmin, assistente virtual");
 var p=document.createElement("div");p.id="yp";p.hidden=true;p.setAttribute("role","dialog");p.setAttribute("aria-label","IAsmin, assistente virtual");
 p.innerHTML='<header><div class="quem">'+ROBO.replace(/ouroR/g,"ouroP")+'<div><b>IAsmin</b><small>Assistente virtual · não é psicóloga</small></div></div><button type="button" aria-label="Fechar">×</button></header><div id="ym" aria-live="polite"></div><div id="yc"></div><form id="yf"><input aria-label="Sua dúvida" placeholder="Escreva sua dúvida" maxlength="300" autocomplete="off"><button>Enviar</button></form>';
 document.body.appendChild(b);document.body.appendChild(p);
