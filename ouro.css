@@ -1,0 +1,12 @@
+/* Detalhes dourados: texto dourado escuro (#8A6420) para ler bem no fundo claro */
+h2::after{content:"";display:block;width:38px;height:2px;background:#B8975A;margin-top:8px}
+.card li>b,.card p>b,.card>b:first-child,.card .l b,.card ol b,.panel li>b,.panel p>b,.entry b,.it small{color:#8A6420!important}
+.acc>button span{color:#B8975A!important}
+summary::marker,details>summary::-webkit-details-marker{color:#B8975A}
+.dia small,.top small,.cal b{color:#8A6420}
+.aviso b,.sub b{color:#8A6420}
+.gtabs button.on,.gtabs [aria-selected=true]{border-color:#B8975A}
+hr{border:0;border-top:1px solid #D9C6A0}
+
+summary{color:var(--deep)}details[open]>summary{color:#8A6420}
+.aviso{border-left:3px solid #B8975A}
