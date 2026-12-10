@@ -172,4 +172,15 @@ $('app').addEventListener('input',function(e){var t=e.target,f=t.getAttribute('d
 document.addEventListener('visibilitychange',function(){if(document.hidden){oc=Date.now()}else if(DB&&!REC&&oc&&Date.now()-oc>300000){bloquear()}});
 render();
 })();
+</script><script>/* Abre sempre em https (sem ele a senha não funciona) */
+if(location.protocol==="http:"&&!/^(localhost|127\.)/.test(location.hostname)){location.replace("https:"+location.href.slice(5))}
+/* Olhinho para ver a senha digitada */
+(function(){var O='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#14284B" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>';
+function por(i){if(i.dataset.olho)return;i.dataset.olho=1;i.setAttribute("autocapitalize","none");i.setAttribute("autocorrect","off");i.spellcheck=false;
+var w=document.createElement("div");w.style.cssText="position:relative;margin:"+(getComputedStyle(i).margin||"0");i.parentNode.insertBefore(w,i);w.appendChild(i);i.style.margin="0";i.style.width="100%";i.style.paddingRight="54px";
+var b=document.createElement("button");b.type="button";b.style.cssText="position:absolute;right:4px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center";
+function pinta(){var v=i.type==="text";b.innerHTML=O+(v?'<path d="M4 20L20 4"/>':'')+'</svg>';b.setAttribute("aria-label",v?"Esconder senha":"Mostrar senha")}
+b.onclick=function(){i.type=i.type==="password"?"text":"password";pinta()};pinta();w.appendChild(b)}
+function varre(){Array.prototype.forEach.call(document.querySelectorAll('input[type="password"]'),por)}
+new MutationObserver(varre).observe(document.documentElement,{childList:true,subtree:true});varre()})();
 </script></body></html>

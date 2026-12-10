@@ -1,4 +1,15 @@
-(function(){var K="gate_suzana_ok",SALT="sr-suzana-2026",HASH="e7921377f3c934f90a8154849ca4589e586c3bcbffca5a7f8ae674e0a3e08fac",RESET="2",LK="suzana-gate";
+/* Abre sempre em https (sem ele a senha não funciona) */
+if(location.protocol==="http:"&&!/^(localhost|127\.)/.test(location.hostname)){location.replace("https:"+location.href.slice(5))}
+/* Olhinho para ver a senha digitada */
+(function(){var O='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#14284B" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>';
+function por(i){if(i.dataset.olho)return;i.dataset.olho=1;i.setAttribute("autocapitalize","none");i.setAttribute("autocorrect","off");i.spellcheck=false;
+var w=document.createElement("div");w.style.cssText="position:relative;margin:"+(getComputedStyle(i).margin||"0");i.parentNode.insertBefore(w,i);w.appendChild(i);i.style.margin="0";i.style.width="100%";i.style.paddingRight="54px";
+var b=document.createElement("button");b.type="button";b.style.cssText="position:absolute;right:4px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center";
+function pinta(){var v=i.type==="text";b.innerHTML=O+(v?'<path d="M4 20L20 4"/>':'')+'</svg>';b.setAttribute("aria-label",v?"Esconder senha":"Mostrar senha")}
+b.onclick=function(){i.type=i.type==="password"?"text":"password";pinta()};pinta();w.appendChild(b)}
+function varre(){Array.prototype.forEach.call(document.querySelectorAll('input[type="password"]'),por)}
+new MutationObserver(varre).observe(document.documentElement,{childList:true,subtree:true});varre()})();
+(function(){var K="gate_suzana_ok",SALT="sr-suzana-2026",HASH="e7921377f3c934f90a8154849ca4589e586c3bcbffca5a7f8ae674e0a3e08fac",RESET="3",LK="suzana-gate";
 try{if(sessionStorage.getItem(K)==="1")return}catch(e){}
 var own=null;try{var o=JSON.parse(localStorage.getItem(LK));if(o&&o.v===RESET)own=o}catch(e){}
 var st=document.createElement("style");st.textContent="main{display:none!important}";document.head.appendChild(st);
@@ -17,7 +28,7 @@ function er(m){document.getElementById("gerr").textContent=m}
 function ok(){try{sessionStorage.setItem(K,"1")}catch(e){}st.remove();d.remove()}
 function go(){er("");if(!(window.crypto&&crypto.subtle)){er("Abra este endereço no Safari ou no Chrome.");return}var v=document.getElementById("g1").value;
 if(mode==="own"){dk(v,own.s).then(function(h){if(h===own.h)ok();else er("Senha incorreta.")});return}
-if(mode==="prov"){dk(v,SALT).then(function(h){if(h===HASH){tmp=v;mode="novo";show()}else er("Senha incorreta.")});return}
+if(mode==="prov"){v=v.trim().toLowerCase();dk(v,SALT).then(function(h){if(h===HASH){tmp=v;mode="novo";show()}else er("Senha incorreta.")});return}
 var v2=document.getElementById("g2").value;if(v.length<6){er("Use pelo menos 6 caracteres.");return}if(v!==v2){er("As senhas não são iguais.");return}if(v===tmp){er("Escolha uma senha diferente da provisória.");return}
 var a=new Uint8Array(12);crypto.getRandomValues(a);var s=hex(a);dk(v,s).then(function(h){try{localStorage.setItem(LK,JSON.stringify({v:RESET,s:s,h:h}))}catch(e){}ok()})}
 show()})();
