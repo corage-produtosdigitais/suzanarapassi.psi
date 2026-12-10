@@ -40,9 +40,9 @@ var m=p.querySelector("#ym"),inp=p.querySelector("input");
 function msg(t,c){var e=document.createElement("p");e.textContent=t;if(c)e.className=c;m.appendChild(e);m.scrollTop=m.scrollHeight;return e}
 function link(h,t){var a=document.createElement("a");a.href=h;a.textContent=t;a.target="_blank";a.rel="noopener";m.appendChild(a);m.scrollTop=m.scrollHeight}
 function perguntar(t){p.querySelector("#yc").style.display="none";msg(t,"eu");var r=responder(t);if(r.crise)return mostrar(r);var d=msg("digitando…");setTimeout(function(){d.remove();mostrar(r)},900)}
-function mostrar(r){var e=msg(r.t,r.crise?"sos":"");if(r.crise){link("tel:188","Ligar 188");link("tel:192","Ligar 192")}else if(r.wa)link(WA,"Agendar pelo WhatsApp");m.scrollTop=e.offsetTop-m.offsetTop-60}
+function mostrar(r){var e=msg(r.t,r.crise?"sos":"");if(r.crise){link("tel:188","Ligar 188");link("tel:192","Ligar 192");link(WA,"Depois, agendar com a Suzana")}else if(r.wa)link(WA,"Agendar pelo WhatsApp");m.scrollTop=e.offsetTop-m.offsetTop-60}
 ["Como agendar?","Atende online?","Qual o valor?","Avaliação neuropsicológica"].forEach(function(t){var x=document.createElement("button");x.type="button";x.textContent=t;x.onclick=function(){perguntar(t)};p.querySelector("#yc").appendChild(x)});
-msg("Oi, eu sou a IAsmin, assistente virtual da Suzana. Pode perguntar sobre o atendimento, sem cerimônia. Só um combinado: não faço terapia nem diagnóstico. Se a dor estiver forte agora, liga 188 (CVV).");
+msg("Oi, eu sou a IAsmin, assistente virtual da Suzana. Pode perguntar sobre o atendimento, sem cerimônia. Só um combinado: não faço terapia nem diagnóstico.");
 b.onclick=function(){p.hidden=false;b.hidden=true};
 p.querySelector("header button").onclick=function(){p.hidden=true;b.hidden=false;b.focus()};
 p.addEventListener("keydown",function(e){if(e.key==="Escape")p.querySelector("header button").click()});
