@@ -87,6 +87,78 @@ footer{margin-top:auto;padding-top:24px;text-align:center;font-size:15px;color:v
  <div class="card"><b>Cuidado</b><p style="margin:4px 0 0">Não use histórias de pacientes, não prometa resultado e não faça diagnóstico em post.</p></div>
 </div></div>
 
+<div class="acc" id="a8"><button type="button"><b>Calendário do ano</b><span>+</span></button><div class="panel">
+<style>
+#an .nv{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+#an .nv button{width:48px;height:48px;border-radius:50%;border:0;font:700 22px system-ui;cursor:pointer}
+#an .mm{text-align:center;font:600 22px Poppins,system-ui,sans-serif}
+#an .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px}
+#an .ch button{border:2px solid transparent;border-radius:999px;padding:6px 12px;font:500 15px Poppins,system-ui,sans-serif;cursor:pointer}
+#an .ch button.on{border-color:#14284B}
+#an .bx{border-radius:22px;padding:18px}
+#an .cmp{border-radius:16px;padding:12px 14px;margin:0 0 12px;background:rgba(255,255,255,.7)}
+#an .gr{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:0 0 12px;text-align:center}
+#an .gr b{font:600 13px Poppins,system-ui,sans-serif;opacity:.8}
+#an .gr span{padding:8px 0;border-radius:10px;background:rgba(255,255,255,.65);font:500 16px Poppins,system-ui,sans-serif}
+#an .gr span.e{background:#14284B;color:#fff}
+#an .gr span.h{outline:3px solid #B8975A}
+#an .it{background:rgba(255,255,255,.8);border-radius:14px;padding:12px 14px;margin:0 0 8px}
+#an .it small{display:block;font:600 13px Poppins,system-ui,sans-serif;letter-spacing:1px;margin-bottom:3px}
+</style>
+<p class="sub">O calendário muda sozinho a cada mês e serve para todos os anos. Escolha o mês.</p>
+<div id="an"></div>
+<script>
+(function(){
+var M=[
+{n:"Janeiro",bg:"#DCE6F5",fg:"#14284B",camp:"Janeiro Branco · saúde mental",ds:[[1,"Ano novo"]],foco:"Recomeço leve, sem cobrança",
+ p:["Autoridade: por que cuidar da saúde mental não é só em crise","Conexão: o que eu desejo para o seu ano, em Stories","Atração: 3 intenções leves para o ano, em vez de metas pesadas","App: comece o ano com um minuto de respiração"]},
+{n:"Fevereiro",bg:"#E6DDF2",fg:"#4A2F78",camp:"Fevereiro Roxo · Alzheimer, lúpus e fibromialgia",ds:[],foco:"Memória, atenção e cuidado com o cérebro",
+ p:["Autoridade: esquecimento comum x sinais de alerta (sem diagnóstico)","Conexão: como eu cuido da minha atenção no dia a dia","Atração: 3 hábitos simples para a memória","App: o espaço de emoções para o Carnaval e a rotina acelerada"]},
+{n:"Março",bg:"#F6DDE8",fg:"#8A2F58",camp:"Mês da Mulher · 8 de março",ds:[[8,"Dia da Mulher"]],foco:"Sobrecarga, limites e autoestima da mulher",
+ p:["Autoridade: o que é a carga mental e como ela adoece","Conexão: uma mensagem para as mulheres que me acompanham","Atração: pare de se cobrar tanto","App: ter a psicóloga na palma da mão"]},
+{n:"Abril",bg:"#D8EAF7",fg:"#1B5A87",camp:"Abril Azul · conscientização do autismo · 2 de abril",ds:[[2,"Dia do Autismo"]],foco:"Neurodiversidade e avaliação",
+ p:["Autoridade: o que é uma avaliação neuropsicológica","Conexão: por que escolhi a neuropsicologia","Atração: sinais que merecem atenção, sem diagnóstico","App: conheça o site e o atendimento"]},
+{n:"Maio",bg:"#DDEEDD",fg:"#2F5E2F",camp:"Dia das Mães · Luta Antimanicomial (18/5)",ds:[[18,"Luta Antimanicomial"]],foco:"Maternidade real, culpa e cuidado",
+ p:["Autoridade: culpa materna e saúde mental","Conexão: um agradecimento às mães que me acompanham","Atração: descanso sem culpa para quem cuida de todo mundo","App: um minuto de respiração para mães corridas"]},
+{n:"Junho",bg:"#F9DAD6",fg:"#8C2F28",camp:"Dia dos Namorados · 12 de junho",ds:[[12,"Dia dos Namorados"]],foco:"Vínculos e relações saudáveis",
+ p:["Autoridade: o que são limites saudáveis na relação","Conexão: o amor-próprio também é relação","Atração: você se identifica com esses sinais nas relações?","App: reconhecendo o que sinto antes de conversar"]},
+{n:"Julho",bg:"#FBEFC9",fg:"#7A5A12",camp:"Férias e pausa · Dia Nacional do TDAH (13/7)",ds:[[13,"Dia do TDAH"]],foco:"Descanso, rotina e atenção",
+ p:["Autoridade: TDAH em adultos, o que a ciência diz","Conexão: como eu descanso nas férias","Atração: férias sem culpa","App: respirar e reconhecer emoções nos dias de pausa"]},
+{n:"Agosto",bg:"#E9DCF5",fg:"#5E3588",camp:"Agosto Lilás · fim da violência contra a mulher · Dia dos Pais",ds:[[7,"Lei Maria da Penha"]],foco:"Relações seguras, rede de apoio e família",
+ p:["Autoridade: sinais de relação abusiva e onde buscar ajuda (Ligue 180)","Conexão: o que aprendi sobre rede de apoio","Atração: você merece relações seguras","App: o contato da Su, um passo de cuidado"]},
+{n:"Setembro",bg:"#FCE9A8",fg:"#6B4E00",camp:"Setembro Amarelo · prevenção do suicídio · 10 de setembro",ds:[[10,"Dia da Prevenção do Suicídio"]],foco:"Falar sobre dor com cuidado",
+ p:["Autoridade: como acolher quem está sofrendo (sem método, sem detalhes)","Conexão: você não precisa passar por isso sozinha(o)","Atração: sinais de que é hora de pedir ajuda","App: sempre cite o CVV 188 (24h, gratuito) e o contato da Su"]},
+{n:"Outubro",bg:"#FAD9E6",fg:"#9C2F5E",camp:"Outubro Rosa · Dia da Saúde Mental (10/10)",ds:[[10,"Dia da Saúde Mental"]],foco:"Corpo, mente e cuidado",
+ p:["Autoridade: o impacto emocional do diagnóstico e do tratamento","Conexão: um lembrete de autocuidado","Atração: 3 pequenos cuidados que cabem na sua rotina","App: o Dia da Saúde Mental, baixe o app e respire"]},
+{n:"Novembro",bg:"#D4E4F8",fg:"#1E4A82",camp:"Novembro Azul · saúde do homem · Consciência Negra (20/11)",ds:[[20,"Consciência Negra"]],foco:"Homens e terapia, saúde mental e sociedade",
+ p:["Autoridade: por que os homens evitam terapia","Conexão: como eu fecho o ano com meus estudos","Atração: sinais de esgotamento no fim do ano","App: indique o app para alguém que você ama"]},
+{n:"Dezembro",bg:"#FBE0CC",fg:"#9A4515",camp:"Dezembro Laranja · Natal e balanço do ano",ds:[[25,"Natal"]],foco:"Balanço, descanso e expectativas das festas",
+ p:["Autoridade: ansiedade de fim de ano e expectativas","Conexão: o que aprendi neste ano","Atração: limites nas festas de família","App: um presente para si, o app gratuito"]}];
+var ROT=["AUTORIDADE","CONEXÃO","ATRAÇÃO","APP E SITE"];
+var hoje=new Date(),m=hoje.getMonth(),y=hoje.getFullYear(),R=document.getElementById("an");
+function dm(ano,mes,k){var d=new Date(ano,mes,1),n=0;while(true){if(d.getDay()===0&&++n===k)return d.getDate();d.setDate(d.getDate()+1)}}
+function marcas(i){var a=M[i].ds.slice();if(i===4)a.push([dm(y,4,2),"Dia das Mães"]);if(i===7)a.push([dm(y,7,2),"Dia dos Pais"]);return a}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function pede(i){var t="Sou psicóloga e neuropsicóloga (Suzana Rapassi, Santo André). Crie 8 ideias de posts para o Instagram em "+M[i].n+" de "+y+", ligadas a: "+M[i].camp+". Misture autoridade, conexão e atração, em tom acolhedor. Regras: sem prometer resultado, sem diagnóstico, sem histórias de pacientes. Para cada ideia, dê formato (Reels, carrossel ou Story), gancho e chamada final.";try{navigator.clipboard.writeText(t)}catch(e){}window.open("https://gemini.google.com/app","_blank")}
+function desenha(){var o=M[m],mk=marcas(m),ini=new Date(y,m,1).getDay(),dias=new Date(y,m+1,0).getDate();
+ var h='<div class="nv"><button type="button" id="anp" aria-label="Mês anterior" style="background:'+o.bg+';color:'+o.fg+'">‹</button><div class="mm">'+o.n+' '+y+'</div><button type="button" id="ann" aria-label="Próximo mês" style="background:'+o.bg+';color:'+o.fg+'">›</button></div>';
+ h+='<div class="ch">'+M.map(function(q,i){return '<button type="button" data-i="'+i+'" class="'+(i===m?"on":"")+'" style="background:'+q.bg+';color:'+q.fg+'">'+q.n.slice(0,3)+'</button>'}).join("")+'</div>';
+ h+='<div class="bx" style="background:'+o.bg+';color:'+o.fg+'"><div class="cmp"><b>'+esc(o.camp)+'</b><br><span style="font-size:15px">Foco do mês: '+esc(o.foco)+'</span></div><div class="gr">'+["D","S","T","Q","Q","S","S"].map(function(d){return "<b>"+d+"</b>"}).join("");
+ for(var k=0;k<ini;k++)h+="<i></i>";
+ for(var d=1;d<=dias;d++){var e=mk.some(function(a){return a[0]===d}),hj=(m===hoje.getMonth()&&y===hoje.getFullYear()&&d===hoje.getDate());h+='<span class="'+(e?"e":"")+(hj?" h":"")+'">'+d+'</span>'}
+ h+='</div>';
+ if(mk.length)h+='<p style="margin:0 0 10px;font-size:15px"><b>Datas:</b> '+mk.map(function(a){return a[0]+" · "+esc(a[1])}).join(" · ")+'</p>';
+ o.p.forEach(function(t,i){h+='<div class="it"><small>'+ROT[i]+'</small>'+esc(t.replace(/^[^:]+:\s*/,""))+'</div>'});
+ h+='<button class="btn" type="button" id="ang" style="margin-top:6px">Pedir mais ideias ao Gemini</button><p class="sub" style="font-size:14px;margin:6px 0 0;color:inherit">O pedido já vai copiado. Cole no Gemini.</p></div>';
+ R.innerHTML=h;
+ R.querySelector("#anp").onclick=function(){m--;if(m<0){m=11;y--}desenha()};
+ R.querySelector("#ann").onclick=function(){m++;if(m>11){m=0;y++}desenha()};
+ R.querySelector("#ang").onclick=function(){pede(m)};
+ Array.prototype.forEach.call(R.querySelectorAll(".ch button"),function(b){b.onclick=function(){m=+b.dataset.i;desenha()}})}
+desenha()})();
+</script>
+</div></div>
+
 <div class="acc" id="a5"><button type="button"><b>Cuidados ao publicar</b><span>+</span></button><div class="panel">
  <div class="card"><ul>
   <li>Não prometa cura, resultado nem prazo.</li>
