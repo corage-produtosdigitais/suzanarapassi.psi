@@ -162,4 +162,5 @@ $("sh").onclick=function(){var m=$("shm");try{if(navigator.clipboard)navigator.c
 $("cp").onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(lg.textContent):Promise.reject()).then(function(){b.textContent="Copiado!"},function(){b.textContent="Selecione e copie o texto acima"});setTimeout(function(){b.textContent="Copiar a legenda"},2000)};
 popula();draw();if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load("500 60px Poppins"),document.fonts.load("300 60px Poppins"),document.fonts.load("400 30px Poppins"),document.fonts.load("600 40px Poppins")]).then(draw,function(){})}
 var q=new URLSearchParams(location.search),t=q.get("t");if(t&&Array.prototype.some.call(tp.options,function(o){return o.value===t})){tp.value=t;tipo();var i=q.get("i");if(i&&t==="car"&&ct.options[i]){ct.value=i;draw()}}})();
-</script></body></html>
+</script><script src="/nav.js" defer></script>
+</body></html>

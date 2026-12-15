@@ -40,4 +40,5 @@ function gera(){var sv=$("sv").value,md=$("md").value,K=[],H=["Suzana Rapassi | 
  $("out").innerHTML=box("Títulos",ls(H,30),30)+box("Descrições",ls(D,90),90)+box("Palavras de busca",K)+box("Palavras negativas",Ng);
  Array.prototype.forEach.call(document.querySelectorAll("[data-c]"),function(b){b.onclick=function(){var t=b.previousElementSibling;try{navigator.clipboard.writeText(t.value).then(function(){b.textContent="Copiado!";setTimeout(function(){b.textContent="Copiar"},1500)})}catch(e){t.select()}}})}
 function calc(){var v=parseFloat($("dia").value)||0;$("calc").innerHTML="Em 14 dias de teste: <b>R$ "+(v*14).toFixed(0).replace(".",",")+"</b><br>Em um mês: cerca de <b>R$ "+(v*30.4).toFixed(0)+"</b>"}
-$("sv").onchange=$("md").onchange=gera;$("dia").oninput=calc;gera();calc()})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main></body></html>
+$("sv").onchange=$("md").onchange=gera;$("dia").oninput=calc;gera();calc()})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main><script src="/nav.js" defer></script>
+</body></html>
