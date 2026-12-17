@@ -32,7 +32,7 @@ function box(t,arr,n){var h='<div class="card"><b>'+t+'</b><div class="aviso" st
 function gera(){var sv=$("sv").value,md=$("md").value,K=[],H=["Suzana Rapassi | CRP 06/97725","Ciência, Escuta e Cuidado","Agende pelo WhatsApp"],D=[];
  var p=sv!=="n",n=sv!=="p";
  if(p){K.push("psicóloga em santo andré","psicóloga santo andré","terapia em santo andré","psicoterapia santo andré");H.unshift("Psicóloga em Santo André","Psicoterapia com Escuta");D.push("Psicoterapia com escuta, ciência e cuidado. Atendimento com a Suzana Rapassi, CRP 06/97725.")}
- if(n){K.push("avaliação neuropsicológica santo andré","neuropsicóloga em santo andré","neuropsicólogo santo andré","avaliação neuropsicológica");H.unshift("Avaliação Neuropsicológica","Neuropsicóloga em Santo André");D.push("Compreenda como sua mente funciona com uma avaliação neuropsicológica cuidadosa e clara.")}
+ if(n){K.push("avaliação neuropsicológica santo andré","avaliação neuropsicológica");H.unshift("Avaliação Neuropsicológica","Avaliação em Santo André");D.push("Compreenda como sua mente funciona com uma avaliação neuropsicológica cuidadosa e clara.")}
  if(md!=="p"){K.push("psicóloga online","terapia online");H.push("Atendimento Online");D.push("Atendimento online, com horário combinado. Chame no WhatsApp e tire suas dúvidas.")}
  if(md!=="o"){H.push("Atendimento Presencial");D.push("Atendimento presencial em Santo André. Converse pelo WhatsApp e agende.")}
  D.push("Um espaço seguro para cuidar da sua saúde mental. Fale com a Suzana pelo WhatsApp.");
@@ -40,5 +40,5 @@ function gera(){var sv=$("sv").value,md=$("md").value,K=[],H=["Suzana Rapassi | 
  $("out").innerHTML=box("Títulos",ls(H,30),30)+box("Descrições",ls(D,90),90)+box("Palavras de busca",K)+box("Palavras negativas",Ng);
  Array.prototype.forEach.call(document.querySelectorAll("[data-c]"),function(b){b.onclick=function(){var t=b.previousElementSibling;try{navigator.clipboard.writeText(t.value).then(function(){b.textContent="Copiado!";setTimeout(function(){b.textContent="Copiar"},1500)})}catch(e){t.select()}}})}
 function calc(){var v=parseFloat($("dia").value)||0;$("calc").innerHTML="Em 14 dias de teste: <b>R$ "+(v*14).toFixed(0).replace(".",",")+"</b><br>Em um mês: cerca de <b>R$ "+(v*30.4).toFixed(0)+"</b>"}
-$("sv").onchange=$("md").onchange=gera;$("dia").oninput=calc;gera();calc()})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main><script src="/nav.js" defer></script>
+$("sv").onchange=$("md").onchange=gera;$("dia").oninput=calc;gera();calc()})();</script><footer>Suzana Rapassi · Psicóloga</footer></main><script src="/nav.js" defer></script>
 </body></html>

@@ -20,5 +20,5 @@ I.forEach(function(x,k){var c=document.createElement("div");c.className="card";c
 var b=document.createElement("input");b.type="checkbox";b.style.cssText="width:28px;height:28px;flex:none;accent-color:#14284B";b.checked=!!S[k];b.setAttribute("aria-label","Postado");
 b.onchange=function(){S[k]=b.checked;try{localStorage.setItem(key,JSON.stringify(S))}catch(e){}};
 var a=document.createElement("a");a.href="estudio.html?t="+x[2]+(x[2]==="car"?"&i="+th[1]:"");a.style.cssText="color:#14284B;text-decoration:none;flex:1";a.innerHTML="<b style='font-weight:500'>"+x[0]+"</b><br><span class='sub' style='font-size:16px'>"+x[1]+"</span>";
-c.appendChild(b);c.appendChild(a);L.appendChild(c)})})();</script><footer>Suzana Rapassi · Psicóloga e Neuropsicóloga</footer></main><script src="/nav.js" defer></script>
+c.appendChild(b);c.appendChild(a);L.appendChild(c)})})();</script><footer>Suzana Rapassi · Psicóloga</footer></main><script src="/nav.js" defer></script>
 </body></html>

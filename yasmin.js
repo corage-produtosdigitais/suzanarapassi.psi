@@ -10,7 +10,7 @@ var R=[
 ["onde",/online|presencial|onde|endereco|cidade|santo andre|local/,"Dos dois jeitos: online ou presencial, em Santo André. Você escolhe o que cabe melhor na sua rotina."],
 ["neuro",/neuro|avaliacao|laudo|teste/,"É um jeito de entender como a sua mente funciona: o que flui bem e onde pode haver dificuldade. Conversa com a Suzana para ver se é o seu caso.",1],
 ["terapia",/psicoterapia|terapia|como funciona|sessao/,"É um espaço seu, para reorganizar emoções, relações e escolhas. Com calma, mas olhando de verdade para o que importa.",1],
-["crp",/crp|registro|quem e|suzana|formacao/,"A Suzana é psicóloga e neuropsicóloga, CRP 06/97725. Em \"Conheça a Suzana\" eu te mostro mais dela."],
+["crp",/crp|registro|quem e|suzana|formacao/,"A Suzana é psicóloga, CRP 06/97725, e faz avaliação neuropsicológica. Em \"Conheça a Suzana\" eu te mostro mais dela."],
 ["sigilo",/sigilo|segredo|privacidade|dados|grava/,"Pode ficar tranquila(o): o que você escreve aqui não é salvo nem enviado. E no atendimento, o sigilo é um dever do Código de Ética do Psicólogo."],
 ["temas",/ansied|ansios|tdah|atencao|luto|perda|relacion|casamento|namoro|depend|limite|autoestima|autoconhec|emoc|triste|raiva|medo|cansa|culpa|solid|estress|sobrecarga/,"Imagino que não esteja leve, e que bom que você falou. A Suzana acolhe temas como ansiedade, TDAH, luto, relacionamentos e autoestima. Aqui eu não avalio nem diagnostico, e não vou arriscar palpite: isso merece uma consulta.",1],
 ["eu",/voce e|robo|humana|psicologa\b|yasmin/,"Sou a IAsmin, assistente virtual. Converso com carinho, mas não sou uma pessoa nem psicóloga. Para te acompanhar de verdade, é com a Suzana."],

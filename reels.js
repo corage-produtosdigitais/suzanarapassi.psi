@@ -22,9 +22,9 @@ var lh=(tam+2)*1.35,topo=940-(l.length*lh)/2+y;
 c.fillStyle="#c9a96a";c.font="italic 130px Georgia,serif";c.fillText("\u201C",W/2,topo-20);
 c.fillStyle="#F8F5EF";c.font="500 "+(tam+2)+"px "+P;l.forEach(function(x,i){c.fillText(x,W/2,topo+55+i*lh)});
 var fim=topo+55+(l.length-1)*lh;c.fillStyle="#B8975A";c.fillRect(W/2-45,fim+40,90,2);
-c.fillStyle="#c9a96a";c.font="500 27px "+P;c.fillText("@psi.suzanarapassi",W/2,H-110);c.fillStyle="#E9E2D2";c.font="300 21px "+P;c.fillText("Psicóloga e Neuropsicóloga · CRP 06/97725",W/2,H-70);c.restore()}
+c.fillStyle="#c9a96a";c.font="500 27px "+P;c.fillText("@psi.suzanarapassi",W/2,H-110);c.fillStyle="#E9E2D2";c.font="300 21px "+P;c.fillText("Psicóloga · CRP 06/97725",W/2,H-70);c.restore()}
 function legenda(){var f=$("rfr").value==="x"?[frase(),"Saúde emocional","saudemental"]:F[$("rfr").value];
-$("rlg").textContent=f[1]+": \u201C"+f[0]+"\u201D\n\nSe essa frase falou com você, talvez seja o momento de olhar para isso com cuidado. Sou Suzana Rapassi, psicóloga e neuropsicóloga, e atendo em Santo André e online.\n\n📅 Para marcar uma consulta, toque no link da bio ou me chame no direct.\n\nCRP 06/97725\n\n#"+f[2]+" #psicologa #neuropsicologa #psicologasantoandre #terapiaonline #saudemental"}
+$("rlg").textContent=f[1]+": \u201C"+f[0]+"\u201D\n\nSe essa frase falou com você, talvez seja o momento de olhar para isso com cuidado. Sou Suzana Rapassi, psicóloga, e atendo em Santo André e online.\n\n📅 Para marcar uma consulta, toque no link da bio ou me chame no direct.\n\nCRP 06/97725\n\n#"+f[2]+" #psicologa #avaliacaoneuropsicologica #psicologasantoandre #terapiaonline #saudemental"}
 function previa(){if(!gravando){quadro(DUR*.7)}}
 function muda(){$("rtx").style.display=$("rfr").value==="x"?"block":"none";arq=null;$("rsv").style.display="none";legenda();previa()}
 ["rfr","ref"].forEach(function(i){$(i).onchange=muda});$("rtx").oninput=muda;
