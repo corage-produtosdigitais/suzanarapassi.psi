@@ -79,6 +79,20 @@ footer{margin-top:auto;padding-top:24px;text-align:center;font-size:15px;color:v
  <div class="card"><b>Cuidado</b><p style="margin:4px 0 0">Não prometa tratamento pelo app e não cite pacientes. O app apoia o dia a dia e não substitui a consulta.</p></div>
 </div></div>
 
+<div class="acc" id="a9"><button type="button"><b>Quem eu sou (carrossel pronto)</b><span>+</span></button><div class="panel">
+ <p class="sub">Post de conexão. Toque em cada imagem para baixar, poste na ordem e fixe no perfil.</p>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;margin:0 0 14px"><a href="quem-sou-1.jpg" download="quem-sou-1.jpg" style="display:block;text-decoration:none"><img src="quem-sou-1.jpg" alt="Quem eu sou, slide 1" loading="lazy" style="width:100%;border-radius:10px;display:block"><span class="sub" style="font-size:14px">Baixar 1</span></a><a href="quem-sou-2.jpg" download="quem-sou-2.jpg" style="display:block;text-decoration:none"><img src="quem-sou-2.jpg" alt="Quem eu sou, slide 2" loading="lazy" style="width:100%;border-radius:10px;display:block"><span class="sub" style="font-size:14px">Baixar 2</span></a><a href="quem-sou-3.jpg" download="quem-sou-3.jpg" style="display:block;text-decoration:none"><img src="quem-sou-3.jpg" alt="Quem eu sou, slide 3" loading="lazy" style="width:100%;border-radius:10px;display:block"><span class="sub" style="font-size:14px">Baixar 3</span></a><a href="quem-sou-4.jpg" download="quem-sou-4.jpg" style="display:block;text-decoration:none"><img src="quem-sou-4.jpg" alt="Quem eu sou, slide 4" loading="lazy" style="width:100%;border-radius:10px;display:block"><span class="sub" style="font-size:14px">Baixar 4</span></a><a href="quem-sou-5.jpg" download="quem-sou-5.jpg" style="display:block;text-decoration:none"><img src="quem-sou-5.jpg" alt="Quem eu sou, slide 5" loading="lazy" style="width:100%;border-radius:10px;display:block"><span class="sub" style="font-size:14px">Baixar 5</span></a></div>
+ <div class="card"><b>Legenda</b><p class="sub" style="font-size:15px;margin:4px 0 8px">Toque no texto para selecionar e copiar.</p><p style="margin:0;white-space:pre-wrap;user-select:all">Oi, eu sou a Suzana, psicóloga e neuropsicóloga. 🤍
+
+Me interessar por gente sempre fez parte de mim, e na Psicologia isso virou um trabalho que faz sentido. Aqui não tem fórmula pronta: tem escuta, respeito à sua história e um caminho feito junto.
+
+Se fizer sentido para você, o link para agendar está na bio. Atendo em Santo André e online.
+
+CRP 06/97725
+
+#psicologia #neuropsicologia #psicologasantoandre #terapiaonline #saudemental</p></div>
+</div></div>
+
 <div class="acc" id="a7"><button type="button"><b>Autoridade, conexão e atração</b><span>+</span></button><div class="panel">
  <p class="sub">Misture os três ao longo da semana. Uma ideia de cada por semana já ajuda. Use o Estúdio para as imagens.</p>
  <div class="card"><b>Autoridade</b><p class="sub" style="font-size:15px;margin:4px 0 8px">Mostram que você estuda, sabe e explica bem.</p><ul style="margin:0;padding-left:20px"><li style="margin:0 0 8px"><b>Mito ou verdade da avaliação neuropsicológica</b><br>Carrossel. “Esquecer onde deixou a chave é sinal de problema?” Explique o que é comum e quando buscar uma avaliação.</li><li style="margin:0 0 8px"><b>Diferença entre psicóloga e neuropsicóloga</b><br>Reels de 40s. Explique em linguagem simples o que cada uma faz.</li><li style="margin:0 0 8px"><b>O que é uma avaliação neuropsicológica</b><br>Carrossel com 5 passos: queixa, entrevista, testes, devolutiva, orientações.</li><li style="margin:0 0 8px"><b>O que a ciência diz sobre ansiedade e sobrecarga emocional</b><br>Post de dica citando uma fonte (livro, estudo ou diretriz), sem exagerar.</li><li style="margin:0 0 8px"><b>Estudei isso esta semana</b><br>Story de bastidor: livro, curso ou supervisão, e o que aprendeu em 1 frase.</li></ul></div>
@@ -228,8 +242,8 @@ function prompt_ia(f,t,o){
  return "Você é a IAsmin, a social media da psicóloga e neuropsicóloga "+NUTRI+" ("+ARROBA+"). Tom: leve, acolhedor, com ciência e cuidado, em português do Brasil.\nRegras: não prometer cura, resultado nem prazo; não usar depoimento nem história de paciente; não fazer diagnóstico; não dar orientação clínica individual.\nCrie: "+FM[f]+".\nAssunto: "+t+".\nObjetivo: "+OB[o]+".\nEntregue só o texto pronto, com legenda curta no final e hashtags com # na frente. Coloque entre colchetes o que for orientação técnica, para a Dra. Suzana revisar.";
 }
 
-function abre(id){["a1","a2","a3","a4","a5"].forEach(function(x){var e=$(x),on=x===id&&!e.classList.contains("open");e.classList.toggle("open",on);e.querySelector("button span").textContent=on?"−":"+"})}
-["a1","a2","a3","a4","a5"].forEach(function(x){$(x).querySelector("button").onclick=function(){abre(x)}});
+function abre(id){["a1","a2","a3","a4","a5","a6","a7","a8","a9"].forEach(function(x){var e=$(x),on=x===id&&!e.classList.contains("open");e.classList.toggle("open",on);e.querySelector("button span").textContent=on?"−":"+"})}
+["a1","a2","a3","a4","a5","a6","a7","a8","a9"].forEach(function(x){$(x).querySelector("button").onclick=function(){abre(x)}});
 
 // selects
 function opts(sel,obj,first){var h=first?'<option value="">'+first+'</option>':"";Object.keys(obj).forEach(function(k){h+='<option value="'+k+'">'+esc(obj[k])+'</option>'});sel.innerHTML=h}
