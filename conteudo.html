@@ -80,7 +80,9 @@ footer{margin-top:auto;padding-top:24px;text-align:center;font-size:15px;color:v
 </div></div>
 
 <div class="acc" id="a10"><button type="button"><b>Criar Reels</b><span>+</span></button><div class="panel">
- <label for="rfr">1. Escolha a frase</label><select id="rfr"></select>
+ <label for="rfm">1. Formato</label><select id="rfm"><option value="frase">Frase (1 tela)</option><option value="telas">Várias telas</option><option value="lista">Lista que aparece aos poucos</option><option value="mito">Mito e verdade</option><option value="perg">Pergunta e resposta</option></select>
+ <label for="rfr" id="rfl">Escolha a frase</label><select id="rfr"></select>
+ <div id="rml" style="display:none"><label for="rls">Textos (um por linha)</label><textarea id="rls" rows="5"></textarea></div>
  <input id="rtx" type="text" maxlength="120" placeholder="Sua frase" style="display:none">
  <label for="rft">2. Foto (ou use a que já está)</label><input id="rft" type="file" accept="image/*">
  <label for="ref">3. Efeito</label><select id="ref"><option value="zoom">Aproximar devagar</option><option value="afasta">Afastar devagar</option><option value="desliza">Deslizar para o lado</option></select>
@@ -300,4 +302,4 @@ $("hts").innerHTML=HTS.map(function(h,i){return'<div class="card"><b>'+esc(h[0])
 $("hts").onclick=function(e){var b=e.target.closest("button");if(!b)return;copiar(HTS[+b.getAttribute("data-i")][1],b)};
 })();
 </script><script src="/nav.js" defer></script>
-<script src="reels.js"></script></body></html>
+<script src="reels.js?v=2"></script></body></html>
