@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://corageprodutosdigitais.com.br/suzanarapassi.psi/sitemap.xml
+Sitemap: https://www.suzanarapassi.com.br/sitemap.xml
